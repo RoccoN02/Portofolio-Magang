@@ -1,0 +1,144 @@
+
+:root{
+--bg:#09090b;
+--card:#18181b;
+--border:#27272a;
+--accent:#6366f1;
+--text:#fafafa;
+--muted:#a1a1aa;
+}
+
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+font-family:Inter,Arial,sans-serif;
+background:var(--bg);
+color:var(--text);
+line-height:1.7;
+}
+
+.hero{
+min-height:100vh;
+background:
+radial-gradient(circle at center, rgba(99,102,241,.25), transparent 40%);
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:25px 8%;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+}
+
+.hero-content{
+max-width:800px;
+margin:auto;
+padding:120px 20px;
+text-align:center;
+}
+
+.tag{
+display:inline-block;
+padding:8px 14px;
+background:#141427;
+border:1px solid var(--border);
+border-radius:999px;
+margin-bottom:20px;
+}
+
+h1{
+font-size:clamp(3rem,8vw,5.5rem);
+line-height:1.1;
+}
+
+.subtitle{
+color:var(--muted);
+margin:20px auto;
+max-width:600px;
+}
+
+.btns{margin-top:30px}
+
+.btn{
+display:inline-block;
+padding:12px 22px;
+background:var(--accent);
+color:white;
+text-decoration:none;
+border-radius:12px;
+margin:8px;
+}
+
+.secondary{
+background:transparent;
+border:1px solid var(--accent);
+}
+
+section{
+padding:90px 8%;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+margin-bottom:25px;
+font-size:2rem;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(180px,1fr));
+gap:18px;
+}
+
+.card,.project{
+background:var(--card);
+border:1px solid var(--border);
+padding:20px;
+border-radius:16px;
+transition:.2s;
+}
+
+.card:hover,.project:hover{
+transform:translateY(-4px);
+}
+
+.project{margin-bottom:18px}
+
+.project span{
+color:var(--muted);
+font-size:.9rem;
+}
+
+footer{
+padding:30px;
+text-align:center;
+color:var(--muted);
+}
+
+.hero-right{
+    margin:20px 0;
+}
+
+.hero-right img{
+    width:220px;
+    height:220px;
+    border-radius:50%;
+    object-fit:cover;
+    border:3px solid var(--accent);
+}
+
+.github-btn{
+    margin-top:5px;
+    text-align:center;
+}
+
+.third{
+    background:#24292e;
+}
